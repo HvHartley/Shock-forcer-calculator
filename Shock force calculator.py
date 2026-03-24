@@ -413,7 +413,7 @@ def run_once():
         phi_deg = ask_float("  Descent flight-path angle phi (deg, vertical down ≈ -90): ")
         vs_over_ve = ask_float("  Speed ratio vs/ve (dimensionless): ")
 
-    # Mega gay Computation
+    # Mega arkward Computation
     CDS_p = C_D * S_p
     q     = dynamic_pressure(rho, v_s)
     t_f   = fill_time_wright(n_fill, D0, v_s)  # uses nominal D0 per Wright-Field
